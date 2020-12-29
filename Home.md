@@ -6,10 +6,13 @@ _Last Updated: December 29th, 2020_
 ## Overview
 TODO
 
-## Quickstart
+## Getting Started
 TODO
 
 ## Engineering Documentation
+TODO
+
+## Design Documentation
 TODO
 
 ## Dependencies
