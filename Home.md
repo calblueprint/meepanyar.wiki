@@ -1,10 +1,11 @@
+_Last Updated: December 29th, 2020_
+
+
 ### Useful Links
 - Link to the meepanyar-node backend repo: https://github.com/calblueprint/meepanyar-node
 - Link to the Airtable base (access required): https://airtable.com/tblHh9HwAn1oGI4ZP/viwXAPkxG6eJLLjJa?blocks=hide
 - Link to notion (access required): https://www.notion.so/Mee-Panyar-a562c30fdb164814a15474700a41d43d
 - Glossary: https://github.com/calblueprint/meepanyar/wiki/Glossary 
-
-_Last Updated: December 29th, 2020_
 
 ## Organization Overview
 Mee Panyar supports rural communities in the operation and maintenance of decentralized solar mini-grids that provide reliable, sustainable energy. This work aims to not only help rural electricians transition from diesel to solar (reducing carbon emissions by 60% and electricity prices by 50%), but to ensure long-term maintenance and proper operation of these new systems through the provision of education and support to rural electricians.
