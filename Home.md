@@ -2,7 +2,7 @@
 - Link to the meepanyar-node backend repo: https://github.com/calblueprint/meepanyar-node
 - Link to the Airtable base (access required): https://airtable.com/tblHh9HwAn1oGI4ZP/viwXAPkxG6eJLLjJa?blocks=hide
 - Link to notion (access required): https://www.notion.so/Mee-Panyar-a562c30fdb164814a15474700a41d43d
-- Commonly used terms and their definitions: https://github.com/calblueprint/meepanyar/wiki/Term-Definitions 
+- Glossary: https://github.com/calblueprint/meepanyar/wiki/Glossary 
 
 _Last Updated: December 29th, 2020_
 
