@@ -1,7 +1,7 @@
 ## Overview
 This page will define app-specific terms that may be initially confusing. Add onto it liberally.
 
-## Term Definitions
+## Glossary
 - __Customers__: Those who pay Mee Panyar on a monthly basis in exchange for power produced by solar mini-grids. 
 - __Financial Reports / Summaries__: A monthly report for a specific site that outlines important information about the site during that month (number of customers yet to pay, total energy usage for the site, etc...)
 - __Incidents__: Reports created by users that detail an incident that occurred within the context of a specific site.
