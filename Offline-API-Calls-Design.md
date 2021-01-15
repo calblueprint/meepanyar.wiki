@@ -14,9 +14,9 @@ Service workers will be used to run the app while offline. We will be using the 
 ## Goals
 - Users should be able to create a customer, meter reading, or payment when offline
 - Customers, meter readings, and payments made offline should be immediately reflected on the client side app
+- Users should be able to create meter readings and payments for customers that were created offline.
 - POST/PUT API requests made when offline should be made ASAP once connection to internet is re-established
 - Summary statistics, such as financial reports, etc... should update accurately when customers, meter readings, or payments are made offline.
-- Data should be refreshed at a regular interval and whenever connection is re-established after previously being offline.
 - Implementation should work on most major browsers (and noted on the ones that do not work). 
   - This is relevant for features such as `background-sync` which may only work on Google Chrome.
 
@@ -24,6 +24,21 @@ Service workers will be used to run the app while offline. We will be using the 
 - Fixing consistency issues that may occur between 2 users managing the same site.
     - We will naively employ a "last-POST-wins" based on the timestamp when the request was initially made.
 - Preserving offline functionality when authentication is required (login)
+
+## Workbox Background Sync
+[Workbox background sync](https://developers.google.com/web/tools/workbox/modules/workbox-background-sync) is a method using the `workbox` library that queues network requests to be made when a user re-establishes connection to the internet.
+
+### Using Background Sync
+- Incorporates exponential drop off for failed requests (error safe)
+- Implementation uses a `sync` event fired by the browser to begin sending requests.
+  - **Delivery can happen even if the user has left the application**
+  - Backup methods available for browsers without `sync` event
+
+Using Background Sync out of the box will allow the developers to abstract away the difference between online and offline when creating customers and payments/meter readings from existing customers. This is because if the initial network request fails due to connection problems, the API request will be placed in the Background Sync queue and re-sent at the next available opportunity.
+
+<TODO: introduce special case problem>
+Meter readings and payments are linked to a customer via a record ID that is assigned to the customer upon its creation.
+Special consideration has to be made for the case where a user is created offline, and meter readings or payments are created for that user.
 
 ## Proposed Solution
 
