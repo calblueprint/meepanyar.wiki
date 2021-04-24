@@ -45,4 +45,4 @@ The navigation between different screens is made possible via the `Link` compone
  ```
 Here the Link component's to prop is set to the route /customers. It wraps over the HomeMenuItem component, so when that specific HomeMenuItem is pressed, the Link component prompts a route/screen change.
 
-Credit to ['People Power`](https://github.com/calblueprint/peoplepower-web/wiki/Routing) documentation.
+Credit to [People Power](https://github.com/calblueprint/peoplepower-web/wiki/Routing) documentation.
