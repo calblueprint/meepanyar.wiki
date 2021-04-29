@@ -29,7 +29,6 @@ Inventory relates products to sites and tracks the current quantity of a given p
 Purchase Requests are user-submitted requests to purchase a product.
 
 **Important Fields**
-- `Inventory`
 - `Amount Purchased` in units based on the product's `Unit` field.
 - `Status` of either Pending, Approved, or Denied. In the code, we use the enum `PurchaseRequestStatus` to match the options in the Airtable single select. NOTE: do not edit the labels of these options unless you simultaneously update the `PurchaseRequestStatus` enum in the app, or it will not work.
 - `Requester` links to the user who created the request
