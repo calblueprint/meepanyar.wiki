@@ -1,0 +1,1 @@
+This guide covers the structure of our Redux store.
