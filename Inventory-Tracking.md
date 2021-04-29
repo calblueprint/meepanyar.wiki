@@ -11,18 +11,18 @@ The Inventory Tracking features rely on the Products, Inventory, Purchase Reques
 Products are items that particular sites can have as inventory (also known as 'inventory types').
 
 **Important Fields**
-- `Name` (e.g. 'Diesel')
+- `Name` (e.g. 'Diesel') is the name of the product
 - `Unit` (e.g. 'can'). Note that units should be in singular form, as '(s)' is added where units are used on the front-end.
 
 ### Inventory
 Inventory relates products to sites and tracks the current quantity of a given product at a site. A site should only have one Inventory record for a given product.
 
 **Important Fields**
-- `Site`
+- `Site` links to the site for which the inventory is tracked.
 - `Current Quantity` represents the most recent quantity of the inventory item. Quantity can be updated through Inventory Updates and Purchase Requests.
-- `Product`
-- `Purchase Requests`
-- `Inventory Updates`
+- `Product` links to the product that the inventory tracks.
+- `Purchase Requests` links to relevant purchase requests for the inventory.
+- `Inventory Updates` links to relevant inventory updates for the inventory.
 - `Period Start Quantity` was meant to track the quantity of an inventory item at the start of the period, but as of 4/28/21, nothing has been implemented to update at the start of a period.
 
 ### Purchase Requests
@@ -45,8 +45,8 @@ Purchase Requests are user-submitted requests to purchase a product.
 Inventory updates track quantity updates to an inventory item.
 
 **Important Fields**
-- `User` links to the user who created the update
-- `Previous Quantity` represents the quantity of the item before the update was created
-- `Updated Quantity` is the new quantity after the update
-- `Created At` is the date/time the update was created
-- `Inventory` links to the inventory item for which the quantity is being updated
+- `User` links to the user who created the update.
+- `Previous Quantity` represents the quantity of the item before the update was created.
+- `Updated Quantity` is the new quantity after the update.
+- `Created At` is the date/time the update was created.
+- `Inventory` links to the inventory item for which the quantity is being updated.
