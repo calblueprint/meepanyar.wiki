@@ -4,7 +4,7 @@ This guide outlines the main components of the Customers features of the app, wh
 - creating payments
 
 # Airtable Overview
-The Customers features rely on the Customers, Meter Readings and Invoices, and Payments tables in Airtable.
+The Customer features rely on the Customers, Meter Readings and Invoices, and Payments tables in Airtable.
 
 ## Customers
 Customers represent an individual using a meter.
