@@ -70,7 +70,7 @@ Interestingly, access resolver functions (the 'function that returns a boolean v
 
 I highly recommend watching the "Video demo of Airlock" listed in the [Resources](https://github.com/calblueprint/meepanyar/wiki/_new#resources) section as the demo makes it clear. The demo of access resolvers and all of its features occur towards the latter half of the video.
 
-### Access Resolver Use
+### Walking through 2 Access Resolver Use Cases
 - We use access resolvers liberally in the project. There are 2 main uses I want to highlight.
 - [Tables.Sites](https://github.com/calblueprint/meepanyar-node/blob/main/resolvers/index.js#L22)
   - The frontend refreshes data using a single `getAllSites` call in [src/lib/redux/refreshData.ts](https://github.com/calblueprint/meepanyar/blob/main/src/lib/redux/refreshData.ts#L20). Each Site record is passed through the `read` access resolver function for the Sites table where:
