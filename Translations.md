@@ -1,4 +1,3 @@
-# Translations 
 This page describes how to use our custom translation tools. 
 
 ## Applying a translated label
