@@ -14,7 +14,8 @@ This guide will cover how to
     2. Identify the newly created User record. If the User was just created from the step above, it will have the same "Username" value as the Username put into the "Creating a User" section, but will not have the same "Password" value since our backend obfuscates passwords for security reasons. 
     3. Link the User record the sites that they will be in charge of by clicking on the "Sites" cell for that User record and assigning the User one or more sites
 
-
+### Screenshot of a user with the username "testU" that is assigned a site called "Second Site"
+![image](https://user-images.githubusercontent.com/35501399/116975511-9c190000-ac74-11eb-9c1a-557ea208dd1e.png)
 
 **Note**: 
 - _**There are no circumstances where a User record should be created via the Airtable UI**_. Our backend (Airlock) obfuscates (hashes) passwords so that they aren't stored in plaintext in Airtable.
