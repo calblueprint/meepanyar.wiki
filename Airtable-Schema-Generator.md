@@ -25,8 +25,7 @@ This file is a schema mapping that describes all the table and column names in a
 This file is **not auto-generated** and must be maintained by the developer. Whenever a column is added or removed from a table, the developer should update the `interface.ts` of the corresponding table record interface so that they are consistent. This file helps type all the records that are pull in from Airtable.
 
 ## Patches
-
-We use patches to maintain the schema update history. TODO JULIAN
+We modify some of the generated files (both `request.js` and `schema.js`) in order to account for offline functionality, hit non-standard endpoints, etc... To save work re-doing this code every time the Airtable Schema Generator is run, we utilize a patch system that stores the diffs from the **base generated files and what's used in main** so that they can be reapplied after each schema regeneration.
 
 
 ## meepanyar
