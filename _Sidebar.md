@@ -5,6 +5,7 @@
 - [Offline Indicators](https://github.com/calblueprint/meepanyar/wiki/Offline-Indicators)
 - [Redux](https://github.com/calblueprint/meepanyar/wiki/Redux)
 - [Translation Tools](https://github.com/calblueprint/meepanyar/wiki/Translations)
+- [Airtable Schema Generator](https://github.com/calblueprint/meepanyar/wiki/Airtable-Schema-Generator)
 
 # Useful links
 - [`meepanyar-node` backend repo](https://github.com/calblueprint/meepanyar-node)
