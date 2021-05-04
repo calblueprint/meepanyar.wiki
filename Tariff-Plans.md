@@ -15,3 +15,4 @@ Here is an [Airtable form](https://airtable.com/shr2HvkE8jZnakV0E) to create a n
 - `Meter Types` are the various types of meter for the tariff plan. They can be either an Analog Meter, Smart Meter, or No Meter. Analog Meter allows the user to input a starting meter and view the rest of the meter reading information. Smart Meter allows the user to only view the meter reading information. No Meter hides all of the meter reading information.
 - `Number of Customers` is a rollup field that counts the number of customers that use this tariff plan.
 
+# Editing in App
