@@ -1,5 +1,6 @@
 # For Admins
 - [Creating a New User and Assigning them a Site](https://github.com/calblueprint/meepanyar/wiki/How-to-Create-a-New-User-and-Assign-them-a-Site)
+- [Adding or Updating or Deleting an Airtable Column or Table](https://github.com/calblueprint/meepanyar/wiki/Adding-or-Updating-or-Deleting-an-Airtable-Column-or-Airtable-Table)
 
 # For Developers
 - [Offline Indicators](https://github.com/calblueprint/meepanyar/wiki/Offline-Indicators)
