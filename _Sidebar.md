@@ -3,6 +3,7 @@
 # For Developers
 - [Offline Indicators](https://github.com/calblueprint/meepanyar/wiki/Offline-Indicators)
 - [Redux](https://github.com/calblueprint/meepanyar/wiki/Redux)
+- [Translation Tools](https://github.com/calblueprint/meepanyar/wiki/Translations)
 
 # Useful links
 - [`meepanyar-node` backend repo](https://github.com/calblueprint/meepanyar-node)
