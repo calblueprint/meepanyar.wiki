@@ -19,19 +19,3 @@ Users of this app are Mee Panyar electricians that service and maintain one or m
 
 ## Getting Started
 Follow the README in https://github.com/calblueprint/meepanyar and https://github.com/calblueprint/meepanyar-node to get started
-
-## Engineering Documentation
-- [Style guide (TODO)]()
-- [Testing (TODO)]()
-- [Deployment (TODO)]()
-
-## Design Documentation
-- [Offline API Calls](https://github.com/calblueprint/meepanyar/wiki/Design:-Offline-API-Calls)
-- [Offline Architecture (TODO)]()
-
-## Dependencies
-- The 'Air Suite'
-    - [Airtable (TODO)]()
-    - [Airlock (TODO)]()
-    - [Airtable Schema Generator (TODO)]()
-- [Redux (TODO)]()
