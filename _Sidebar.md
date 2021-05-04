@@ -1,5 +1,5 @@
 # For Admins
-- [Creating a new User and Assigning them a Site](https://github.com/calblueprint/meepanyar/wiki/How-to-Create-a-User-and-Assign-them-a-Site)
+- [Creating a New User and Assigning them a Site](https://github.com/calblueprint/meepanyar/wiki/How-to-Create-a-New-User-and-Assign-them-a-Site)
 
 # For Developers
 - [Offline Indicators](https://github.com/calblueprint/meepanyar/wiki/Offline-Indicators)
