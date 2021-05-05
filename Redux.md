@@ -143,3 +143,4 @@ const product = useSelector((state: RootState) => selectProductByInventoryId(sta
 # Helpful links
 - https://redux-toolkit.js.org/api/createEntityAdapter
 - https://react-redux.js.org/api/hooks#useselector
+- https://react-redux.js.org/using-react-redux/accessing-store
