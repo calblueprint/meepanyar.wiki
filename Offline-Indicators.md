@@ -1,6 +1,6 @@
-This guide outlines how we use various indicators to inform and guide the user if their device is offline.
+**Audience**: Developer
 
-**Audience**: developers
+This guide outlines how we use various indicators to inform and guide the user if their device is offline.
 
 ***
 
