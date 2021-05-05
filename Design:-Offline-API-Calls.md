@@ -43,13 +43,14 @@ Service workers will be used to run the app while offline. We will be using the 
 
 ### Using Background Sync
 - Incorporates exponential drop off for failed requests (error safe)
-- Requests waiting to be sent are stored in a queue in indexedb as [Blobs](https://developer.mozilla.org/en-US/docs/Web/API/Blob).
+- Requests waiting to be sent are stored in a queue in indexedb.
 - Implementation uses a `sync` event fired by the browser to begin sending requests.
   - **Delivery can happen even if the user has left the application**
   - Backup methods available for browsers without `sync` event
 
 ## Offline Cases and Solutions
-Offline functionality is complicated by the existence of [dependent objects](https://s3.amazonaws.com/erwin-us/Support/95/CA+ERwin+Data+Modeler+r9+5-ENU/Bookshelf_Files/HTML/ERwin%20Overview/index.htm?toc.htm?254581.html) in the database schema, such as meter readings, payments, customer updates, and incident report updates. These objects are linked to independent objects such as customers, incident reports, etc. 
+Offline functionality is complicated by the existence of [dependent objects](https://s3.amazonaws.com/erwin-us/Support/95/CA+ERwin+Data+Modeler+r9+5-ENU/Bookshelf_Files/HTML/ERwin%20Overview/index.htm?toc.htm?254581.html) in the database schema, such as meter readings, payments, customer updates, and incident report updates. These objects are linked to independent objects such as customers, incident reports, etc.
+
 
 You can only "link" an object to another in Airtable by passing the `recordID` of an existing object (Airtable's foreign key for that object) as a value when creating the new object. This complicates cases for offline functionality because an object only receives a `recordID` once it is written to Airtable.
 
@@ -59,12 +60,11 @@ There are 3 distinct object creation cases that need to be accounted for:
 |-------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | An independent object (ie: customer, incident report, etc) gets created while offline                                         | We will store the object in Redux so it is shown immediately to the client. We queue an API request to the backend that will be sent when connection is re-established to create the object in Airtable.                                                                                       |
 | A dependent object (ie: meter reading for a customer) gets created while offline from an independent object with a record ID. | Same solution as above, since a record ID is available to link the two objects together, no special action needs to be taken for the queued API request to create the dependent object.                                                                                                        |
-| A dependent object gets created offline from an independent object without a record ID.                                       | This case happens when an independent object is created while offline, and an object dependent on the independent object is also created. To account for this case, we modify the original API request (stored in indexedb) intended to create the independent object to also create and link the dependent object. |
+| A dependent object gets created offline from an independent object without a record ID.                                       | This case happens when an independent object is created while offline, and an object dependent on the independent object is also created. This solution is out of scope for the MVP. |
 
 Using Background Sync out of the box will allow the developers to abstract away the first two cases. This is because if the initial network request fails due to connection problems, the API request will be placed in the Background Sync queue and re-sent at the next available opportunity.
 
 ## Concerns
-- Workbox does not expose an API to modify requests that have been queued. These functions will need to be in-house and there isn't guaranteed support by the library in the future.
 - The API requests stored in the indexedb queue may be fired off by web workers when connectivity is re-established. If that's the case, we need to account for race conditions between modifying an API request and that API request being sent off.
 
 ## Alternatives Solutions Considered
