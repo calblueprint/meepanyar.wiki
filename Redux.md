@@ -1,3 +1,5 @@
+**Audience:** Developer
+
 This guide covers the structure and workflows of our Redux store.
 
 # Redux store structure
