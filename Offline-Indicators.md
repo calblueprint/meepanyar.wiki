@@ -2,8 +2,6 @@
 
 This guide outlines how we use various indicators to inform and guide the user if their device is offline.
 
-***
-
 ## Overview
 There are a few primary indicators for when a user is offline: 
 - Snackbar
