@@ -1,7 +1,9 @@
 # For Admins
 - [Creating a New User and Assigning them a Site](https://github.com/calblueprint/meepanyar/wiki/How-to-Create-a-New-User-and-Assign-them-a-Site)
 - [Adding or Updating or Deleting an Airtable Column or Table](https://github.com/calblueprint/meepanyar/wiki/Adding-or-Updating-or-Deleting-an-Airtable-Column-or-Airtable-Table)
-- [Adding, editing, and deleting products and inventory](https://github.com/calblueprint/meepanyar/wiki/Adding,-editing,-and-deleting-products-and-inventory)
+## Inventory
+- [Adding, Editing, and Deleting Products and Inventory](https://github.com/calblueprint/meepanyar/wiki/Adding,-editing,-and-deleting-products-and-inventory)
+- [Reviewing Purchase Requests] https://github.com/calblueprint/meepanyar/wiki/Reviewing-Purchase-Requests
 
 # For Developers
 - [Offline Indicators](https://github.com/calblueprint/meepanyar/wiki/Offline-Indicators)
