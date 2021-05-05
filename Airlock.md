@@ -1,7 +1,7 @@
 ## Overview
 [Airlock](https://github.com/calblueprint/airlock) is the platform solution developed by the Blueprint Integration team that acts as an intermediate server between Airtable and a web-client. Airlock was developed to handle issues of authentication and access control that Airtable does not come out-of-the-box with. The Airlock server mounts on top of our backend express server (code [here](https://github.com/calblueprint/meepanyar-node/blob/main/index.js#L46)), and we use the Airlock client (code [here](https://github.com/calblueprint/meepanyar/blob/main/src/lib/airtable/airtable.js#L11)) to interact with it.
 
-For in-depth documentation on Airlock, follow the link under [Resources](https://github.com/calblueprint/meepanyar/wiki/_new#resources) at the bottom of the page
+For in-depth documentation on Airlock, follow the link under [Resources](https://github.com/calblueprint/meepanyar/wiki/Airlock#resources) at the bottom of the page
 
 ## Use Case
 For authentication, we make use of Airlock's `base.register`, `base.login` and `base.logout` calls in [airlock.ts](https://github.com/calblueprint/meepanyar/blob/main/src/lib/airlock/airlock.ts) to handle login, sign up, and log out. Under the hood, Airlock handles authentication, hashing of passwords, and issuing of access tokens to browsers automatically for us, which is why code for these 3 things do not exist explicitly in the codebase.
@@ -68,7 +68,7 @@ Interestingly, access resolver functions (the 'function that returns a boolean v
 - In the event of a `write`:
   - the object returned by the access resolve function is attempted to be persisted to Airtable
 
-I highly recommend watching the "Video demo of Airlock" listed in the [Resources](https://github.com/calblueprint/meepanyar/wiki/_new#resources) section as the demo makes it clear. The demo of access resolvers and all of its features occur towards the latter half of the video.
+I highly recommend watching the "Video demo of Airlock" listed in the [Resources](https://github.com/calblueprint/meepanyar/wiki/Airlock#resources) section as the demo makes it clear. The demo of access resolvers and all of its features occur towards the latter half of the video.
 
 ### Walking through 2 Access Resolver Use Cases
 - We use access resolvers liberally in the project. There are 2 main uses I want to highlight.
