@@ -1,5 +1,7 @@
 This guide will show how to deploy the backend and the frontend to our production environment. Our frontend is deployed on Netlify and our backend is deployed on Heroku. This was done because of convenience (Netlify has a great interface for deploying frontend websites and Heroku is great for deploying backend). Feel free to change the deployment site if desired, but be sure to keep this document up-to-date if you decide to do so.
 
+This document assumes you already have access to the backend and frontend apps on Heroku and Netlify respectively.
+
 
 ## Deploying the Frontend
 Netlify usually automatically deploys changes that come into main. If this is undesired behavior (because the backend does NOT automatically deploy). It can be turned off in build settings.
