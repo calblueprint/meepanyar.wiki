@@ -10,10 +10,14 @@ This section assumes you've already set up the "Meepanyar" app on Netlify
 2. Click "meepanyar" under the "Sites" section
 ![image](https://user-images.githubusercontent.com/35501399/117151698-2c873b80-ad6e-11eb-8bc9-dda72967880b.png)
 3. Click the "Production Deploys" section
-![image](https://user-images.githubusercontent.com/35501399/117151927-60faf780-ad6e-11eb-8849-7db069c3ccef.png)
-4. Click the "Trigger Deploy --> Deploy Site"
+![image](https://user-images.githubusercontent.com/35501399/117151927-60faf780-ad6e-11eb-8849-7db069c3ccef.png)'
+4. If you click on the "Deploy Settings" and scroll down, you can set any necessary environment variables. Currently, we have the following environment variables set:
+   - REACT_APP_AIRTABLE_API_KEY
+   - REACT_APP_AIRTABLE_BASE_ID
+   - REACT_APP_AIRTABLE_ENDPOINT_URL
+5. After you're done with step 4, go back to the "Production Deploys" section. Click the "Trigger Deploy --> Deploy Site"
 ![image](https://user-images.githubusercontent.com/35501399/117152068-8556d400-ad6e-11eb-9c92-d8d314e74fae.png)
-5. You will be sent to a screen similar to this. You can watch your deploy occur.
+6. You will be sent to a screen similar to this. You can watch your deploy occur.
 
 Netlify's interface is really user-friendly. Feel free to go searching around on it. You can change environment variables under the "Deploy Settings".
 
