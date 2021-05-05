@@ -50,10 +50,94 @@ We divide the store into the following slices:
 ### Relevant PRs
 - [#83: Site Data Refactor to make similar to CustomerData and InventoryData](https://github.com/calblueprint/meepanyar/pull/83)
 
-# Accessing the store
-
-We primarily use selectors to access data from the Redux store.
-
-Read more in the Redux documentation about this method.
+# Retrieving data from the store using selectors
+We use selectors and hooks to access data from the Redux store. Redux recommends using the React-Redux hooks API as the default approach over the `connect` API, as it is "simpler and works better with TypeSript" ([Redux Docs](https://react-redux.js.org/api/hooks))
 
 Each slice listed in the previous section has several selectors dedicated to retrieving various data from the store.
+
+## Custom selectors
+For data based on entity adapters, we import a set of default selectors through `getSelectors` (see [Redux docs](https://redux-toolkit.js.org/api/createEntityAdapter#selector-functions)).
+
+```jsx
+// inventoryDataSlice.ts
+export const {
+  selectEntities: selectAllCurrentSiteInventory,
+  selectAll: selectAllCurrentSiteInventoryArray,
+  selectById: selectCurrentSiteInventoryById,
+  selectIds: selectCurrentSiteInventoryIds,
+} = siteInventoryAdapter.getSelectors(
+  (state: RootState) => state.inventoryData.sitesInventory[state.siteData.currentSiteId].siteInventory,
+);
+```
+
+We can use these selectors to build other selectors using `createSelector` (learn more in [Redux docs](https://redux-toolkit.js.org/api/createSelector)), which maximizes the performance benefits of using selectors since selectors are designed so that a  selector is not recomputed unless one of its arguments changes. Here are some example applications of custom selectors based on the data in `current___Id` values in the store.
+
+```jsx
+// inventoryData.ts
+
+// -- Custom selectors for current inventory and purchase request --
+
+// Select the value for currentInventoryId directly from the store
+export const selectCurrentInventoryId = (state: RootState): string => state.inventoryData.currentInventoryId;
+
+// Select the value for currentPurchaseRequestId directly from the store
+export const selectCurrentPurchaseRequestId = (state: RootState): string =>
+  state.inventoryData.currentPurchaseRequestId;
+
+// Select the inventory record corresponding to the current inventory item (based on currentInventoryId)
+export const selectCurrentInventory = createSelector(
+  selectCurrentInventoryId,
+  store.getState,
+  (currentInventoryId, state) => selectCurrentSiteInventoryById(state, currentInventoryId),
+);
+
+// Select the product corresponding to the current inventory item (based on currentInventoryId)
+export const selectCurrentInventoryProduct = createSelector(
+  selectCurrentInventoryId,
+  store.getState,
+  (inventoryId, state) => selectProductByInventoryId(state, inventoryId),
+);
+```
+**Usage Example**
+``` jsx
+// CreatePurchaseRequest.tsx
+
+...
+import { useSelector } from 'react-redux';
+import { selectCurrentInventoryProduct } from '../../lib/redux/inventoryData';
+...
+const product = useSelector(selectCurrentInventoryProduct);
+...
+```
+
+## Selectors with arguments
+Sometimes we need selectors that can take in arguments. For example, the following selector is used to retrieve a product based on an inventory id parameter.
+
+```jsx
+// inventoryData.ts
+
+const getInventoryId = (_: RootState, inventoryId: string) => inventoryId;
+...
+export const selectProductByInventoryId = createSelector(getInventoryId, store.getState, (inventoryId, state) =>
+  selectProductById(state, selectProductIdByInventoryId(state, inventoryId) || ''),
+);
+```
+
+**Usage example:**
+
+```jsx
+// PurchaseRequest.tsx
+
+import { useSelector } from 'react-redux';
+import { RootState } from '../../lib/redux/store';
+import { EMPTY_PRODUCT } from '../../lib/redux/inventoryDataSlice';
+import { selectProductByInventoryId } from '../../lib/redux/inventoryData';
+
+...
+const product = useSelector((state: RootState) => selectProductByInventoryId(state, purchaseRequest.inventoryId)) || EMPTY_PRODUCT;
+```
+
+
+# Helpful links
+- https://redux-toolkit.js.org/api/createEntityAdapter
+- https://react-redux.js.org/api/hooks#useselector
