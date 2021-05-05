@@ -1,3 +1,5 @@
+**Audience**: Developer
+
 This guide outlines the main components of the Inventory Tracking features of the app, which includes:
 - including creating new products (inventory types)
 - adding inventory for a site
