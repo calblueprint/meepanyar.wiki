@@ -2,12 +2,14 @@
 
 This guide walks through how to review (approve/deny) a purchase request.
 
-**Note**: only users with Admin access (where the Admin field is selected in Airtable) are authorized to review purchase requests in the app.
-
 The **Status** of a purchase request can either be:
 - Pending (not yet reviewed)
 - Approved (reviewed and approved by an admin user)
 - Denied (reviewed and denied by an admin user).
+
+**Note**: only users with Admin access (where the Admin field is selected in Airtable) are authorized to review purchase requests in the app.
+
+**Note**: purchase requests are designed to be submitted **after** completing the purchase. This is why the inventory's **Current Quantity** field is updated immediately after a purchase request is created rather than after it is reviewed. Therefore, approving or denying a request has no effect on the inventory item itself.
 
 ## Review a request
 1. Log in as an admin user.
