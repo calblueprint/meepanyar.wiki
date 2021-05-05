@@ -1,4 +1,4 @@
-This guide will show how to deploy the backend and the frontend to our production environment.
+This guide will show how to deploy the backend and the frontend to our production environment. Our frontend is deployed on Netlify and our backend is deployed on Heroku. This was done because of convenience (Netlify has a great interface for deploying frontend websites and Heroku is great for deploying backend). Feel free to change the deployment site if desired, but be sure to keep this document up-to-date if you decide to do so.
 
 
 ## Deploying the Frontend
@@ -16,3 +16,27 @@ This section assumes you've already set up the "Meepanyar" app on Netlify
 5. You will be sent to a screen similar to this. You can watch your deploy occur.
 
 Netlify's interface is really user-friendly. Feel free to go searching around on it. You can change environment variables under the "Deploy Settings".
+
+
+## Deploying the Backend
+Our backend is on Heroku. Our backend is not automatically deployed. This was done mostly to save credits since continuous deployment wasn't necessary during testing.
+
+1. Go to https://dashboard.heroku.com/apps and click the backend app (ours is called `meepanyar-node`)
+![image](https://user-images.githubusercontent.com/35501399/117153338-b683d400-ad6f-11eb-9a55-f39708301502.png)
+2. You may set any environment variables necessary in the "settings" section. Click "Reveal Config Vars" and you can put it any necessary environment variables the backend requires. Currently, our backend has the following environment variables:
+   - AIRTABLE_API_KEY
+   - AIRTABLE_API_VERSION
+   - AIRTABLE_BASE_ID
+   - AIRTABLE_ENDPOINT_URL
+   - AIRTABLE_USER_AGENT
+   - AZURE_STORAGE_ACCOUNT_NAME
+   - AZURE_STORAGE_CONNECTION_STRING
+   - DISABLE_HASH_PASSWORD
+   - PRODUCTION_WEB_URL
+   - REACT_APP_AIRTABLE_API_KEY
+   - REACT_APP_AIRTABLE_BASE_ID
+   - SALT_ROUNDS
+   - SERVER_URL (points to itself)
+![image](https://user-images.githubusercontent.com/35501399/117153560-f21e9e00-ad6f-11eb-8995-8c4ab7582969.png)
+3. Go to the "Deploy" tab and at the bottom you can enable automatic deploys or deploy manually.
+![image](https://user-images.githubusercontent.com/35501399/117154319-943e8600-ad70-11eb-96d5-76498dded62c.png)
