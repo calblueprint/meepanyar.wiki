@@ -43,7 +43,7 @@ We divide the store into the following slices:
 ### Relevant PRs
 - [#71: [CustomerData Refactor] CustomerData has Payments and MeterReadings as EntityAdapters](https://github.com/calblueprint/meepanyar/pull/71)
 
-# `siteData`
+## `siteData`
 - `isLoading`: TODO figure out
 - `currentSiteId`: id of the site that the user is currently viewing (which can be toggled using the dropdown on the `Home` screen (/home)
 - `sites`: a map between site ids and site records, which is limited to the sites that the user has access to. Note that this is *not* an entity adapter.
