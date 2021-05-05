@@ -8,6 +8,7 @@
 - [Translation Tools](https://github.com/calblueprint/meepanyar/wiki/Translations)
 - [Airtable Schema Generator and Patches](https://github.com/calblueprint/meepanyar/wiki/Airtable-Schema-Generator-and-Patches)
 - [How to Deploy the Backend and Frontend to Production](https://github.com/calblueprint/meepanyar/wiki/How-to-Deploy-the-Backend-and-Frontend-to-Production)
+- [Setting Up Azure for Photos (TODO)](TODO)
 
 # Useful links
 - [`meepanyar-node` backend repo](https://github.com/calblueprint/meepanyar-node)
