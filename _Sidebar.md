@@ -7,7 +7,7 @@
 - [Redux](https://github.com/calblueprint/meepanyar/wiki/Redux)
 - [Translation Tools](https://github.com/calblueprint/meepanyar/wiki/Translations)
 - [Airtable Schema Generator and Patches](https://github.com/calblueprint/meepanyar/wiki/Airtable-Schema-Generator-and-Patches)
-- [How to Deploy the Backend and Frontend to Production](https://github.com/calblueprint/meepanyar/wiki/How-to-Deploy-the-Backend-and-Frontend)
+- [How to Deploy the Backend and Frontend to Production](https://github.com/calblueprint/meepanyar/wiki/How-to-Deploy-the-Backend-and-Frontend-to-Production)
 
 # Useful links
 - [`meepanyar-node` backend repo](https://github.com/calblueprint/meepanyar-node)
