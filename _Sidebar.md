@@ -12,7 +12,7 @@
 - [Airtable Schema Generator and Patches](https://github.com/calblueprint/meepanyar/wiki/Airtable-Schema-Generator-and-Patches)
 - [How to Deploy the Backend and Frontend to Production](https://github.com/calblueprint/meepanyar/wiki/How-to-Deploy-the-Backend-and-Frontend-to-Production)
 - [Inventory Tracking](https://github.com/calblueprint/meepanyar/wiki/Inventory-Tracking)
-- [Setting Up Azure for Photos (TODO)](TODO)
+- [Setting Up Azure Storage](https://github.com/calblueprint/meepanyar/wiki/Setting-up-Azure-Storage)
 
 # Useful links
 - [`meepanyar-node` backend repo](https://github.com/calblueprint/meepanyar-node)
