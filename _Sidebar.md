@@ -1,7 +1,7 @@
 # For Admins
 - [Creating a New User and Assigning them a Site](https://github.com/calblueprint/meepanyar/wiki/How-to-Create-a-New-User-and-Assign-them-a-Site)
 - [Adding or Updating or Deleting an Airtable Column or Table](https://github.com/calblueprint/meepanyar/wiki/Adding-or-Updating-or-Deleting-an-Airtable-Column-or-Airtable-Table)
-- - [Testing Translations in a Production Environment](https://github.com/calblueprint/meepanyar/wiki/How-to-Test-the-App's-Translations-in-Chrome#testing-translations-in-a-production-environment)
+- [Testing Translations in a Production Environment](https://github.com/calblueprint/meepanyar/wiki/How-to-Test-the-App's-Translations-in-Chrome#testing-translations-in-a-production-environment)
 ### Inventory
 - [Adding, Editing, and Deleting Products and Inventory](https://github.com/calblueprint/meepanyar/wiki/Adding,-editing,-and-deleting-products-and-inventory)
 - [Reviewing Purchase Requests](https://github.com/calblueprint/meepanyar/wiki/Reviewing-Purchase-Requests)
