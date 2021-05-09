@@ -4,6 +4,7 @@
 ### Inventory
 - [Adding, Editing, and Deleting Products and Inventory](https://github.com/calblueprint/meepanyar/wiki/Adding,-editing,-and-deleting-products-and-inventory)
 - [Reviewing Purchase Requests](https://github.com/calblueprint/meepanyar/wiki/Reviewing-Purchase-Requests)
+- [Testing Translations in a Production Environment](https://github.com/calblueprint/meepanyar/wiki/How-to-Test-the-App's-Translations-in-Chrome#testing-translations-in-a-production-environment)
 
 # For Developers
 - [Offline Indicators](https://github.com/calblueprint/meepanyar/wiki/Offline-Indicators)
@@ -13,6 +14,7 @@
 - [How to Deploy the Backend and Frontend to Production](https://github.com/calblueprint/meepanyar/wiki/How-to-Deploy-the-Backend-and-Frontend-to-Production)
 - [Inventory Tracking](https://github.com/calblueprint/meepanyar/wiki/Inventory-Tracking)
 - [Setting Up Azure Storage](https://github.com/calblueprint/meepanyar/wiki/Setting-up-Azure-Storage)
+- [Testing Translations in a Development Environment](https://github.com/calblueprint/meepanyar/wiki/How-to-Test-the-App's-Translations-in-Chrome#testing-translations-in-an-development-environment)
 
 # Useful links
 - [`meepanyar-node` backend repo](https://github.com/calblueprint/meepanyar-node)
